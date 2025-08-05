@@ -1,0 +1,7 @@
+Problem Statement
+You are visiting a city where there are buildings on both sides of a river. The river runs horizontally,
+and buildings are aligned in a straight line on each side. You are given an integer array heights of
+size n where heights[i] represents the height of the i-th building on one side of the river. A
+building has a river view if it can see the river without any taller buildings obstructing the view from
+the left. Return a list of indices (0-indexed) of buildings that have a river view, sorted in increasing
+order from left to right.

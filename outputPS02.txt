@@ -1,0 +1,1 @@
+Buildings with river view (indices): [0, 2, 3]
